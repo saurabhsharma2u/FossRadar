@@ -1157,6 +1157,18 @@
     "lastSynced": "2026-12-18T12:22:00.810Z"
   },
   {
+    "name": "Step CI",
+    "owner": "stepci",
+    "repo": "stepci",
+    "url": "https://github.com/stepci/stepci",
+    "category": "API Platform",
+    "self_hostable": true,
+    "replaces": [
+      "Checkly",
+      "Postman"
+    ]
+  },
+  {
     "name": "Aural",
     "owner": "1146345502",
     "repo": "aural-oss",
@@ -4555,6 +4567,13 @@
     "homepage": "https://www.redmine.org",
     "hasFunding": false,
     "lastSynced": "2026-12-18T12:22:00.810Z"
+  },
+  {
+    "name": "Taiga",
+    "owner": "taigaio",
+    "repo": "taiga",
+    "url": "https://github.com/taigaio/taiga",
+    "category": "Bug tracking (Jira alternatives):"
   },
   {
     "name": "Metabase",
@@ -8092,6 +8111,14 @@
     "lastSynced": "2026-12-18T12:22:00.810Z"
   },
   {
+    "name": "Discuss",
+    "owner": "karthikeyankc",
+    "repo": "discuss",
+    "url": "https://github.com/karthikeyankc/discuss",
+    "category": "Communication - Social Networks and Forums",
+    "self_hostable": true
+  },
+  {
     "name": "Elgg",
     "owner": "Elgg",
     "repo": "Elgg",
@@ -11155,6 +11182,18 @@
     "lastSynced": "2026-12-18T12:22:00.810Z"
   },
   {
+    "name": "Papercups",
+    "owner": "papercups-io",
+    "repo": "papercups",
+    "url": "https://github.com/papercups-io/papercups",
+    "category": "Customer Engagement",
+    "self_hostable": true,
+    "replaces": [
+      "Intercom",
+      "Zendesk"
+    ]
+  },
+  {
     "name": "Quackback",
     "owner": "QuackbackIO",
     "repo": "quackback",
@@ -11640,6 +11679,19 @@
     },
     "hasFunding": true,
     "lastSynced": "2026-12-18T12:22:00.810Z"
+  },
+  {
+    "name": "LunaTrace",
+    "owner": "lunasec-io",
+    "repo": "lunasec",
+    "url": "https://github.com/lunasec-io/lunasec",
+    "category": "Cybersecurity",
+    "self_hostable": true,
+    "replaces": [
+      "GitHub Dependabot",
+      "Snyk.io",
+      "SonaType Nexus"
+    ]
   },
   {
     "name": "Matano",
@@ -14630,6 +14682,18 @@
     "lastSynced": "2026-12-18T12:22:00.810Z"
   },
   {
+    "name": "Shuup",
+    "owner": "shuup",
+    "repo": "shuup",
+    "url": "https://github.com/shuup/shuup",
+    "category": "E-commerce",
+    "self_hostable": true,
+    "replaces": [
+      "Shopify",
+      "Ecwid"
+    ]
+  },
+  {
     "name": "Solidus",
     "owner": "solidusio",
     "repo": "solidus",
@@ -15057,6 +15121,17 @@
     "lastSynced": "2026-12-18T12:22:00.810Z"
   },
   {
+    "name": "Orchest",
+    "owner": "orchest",
+    "repo": "orchest",
+    "url": "https://github.com/orchest/orchest",
+    "category": "ELT / ETL",
+    "self_hostable": true,
+    "replaces": [
+      "Fivetran"
+    ]
+  },
+  {
     "name": "Prefect",
     "owner": "prefecthq",
     "repo": "prefect",
@@ -15092,6 +15167,17 @@
     },
     "hasFunding": false,
     "lastSynced": "2026-12-18T12:22:00.810Z"
+  },
+  {
+    "name": "Selefra",
+    "owner": "selefra",
+    "repo": "selefra",
+    "url": "https://github.com/selefra/selefra",
+    "category": "ELT / ETL",
+    "self_hostable": true,
+    "replaces": [
+      "Fivetran"
+    ]
   },
   {
     "name": "Aster Mail",
@@ -18005,6 +18091,14 @@
     },
     "hasFunding": true,
     "lastSynced": "2026-12-18T12:22:00.810Z"
+  },
+  {
+    "name": "Apaxy",
+    "owner": "oupala",
+    "repo": "apaxy",
+    "url": "https://github.com/oupala/apaxy",
+    "category": "File Transfer - Web-based File Managers",
+    "self_hostable": true
   },
   {
     "name": "copyparty",
@@ -22765,6 +22859,13 @@
     "lastSynced": "2026-12-18T12:22:00.810Z"
   },
   {
+    "name": "Crater",
+    "owner": "crater-invoice",
+    "repo": "crater",
+    "url": "https://github.com/crater-invoice/crater",
+    "category": "Invoicing (FreshBooks / QuickBooks alternatives)"
+  },
+  {
     "name": "Invoice Ninja",
     "owner": "invoiceninja",
     "repo": "invoiceninja",
@@ -23944,6 +24045,14 @@
     },
     "hasFunding": true,
     "lastSynced": "2026-12-18T12:22:00.810Z"
+  },
+  {
+    "name": "Bicimon",
+    "owner": "knrdl",
+    "repo": "bicimon",
+    "url": "https://github.com/knrdl/bicimon",
+    "category": "Maps and Global Positioning System (GPS)",
+    "self_hostable": true
   },
   {
     "name": "Dawarich",
@@ -27416,6 +27525,17 @@
     "lastSynced": "2026-12-18T12:22:00.810Z"
   },
   {
+    "name": "MetriQL",
+    "owner": "metriql",
+    "repo": "metriql",
+    "url": "https://github.com/metriql/metriql",
+    "category": "Metrics store",
+    "self_hostable": true,
+    "replaces": [
+      "Looker"
+    ]
+  },
+  {
     "name": "MLCraft",
     "owner": "mlcraft-io",
     "repo": "mlcraft",
@@ -28641,6 +28761,14 @@
     "lastSynced": "2026-12-18T12:22:00.810Z"
   },
   {
+    "name": "POMjs",
+    "owner": "joho1968",
+    "repo": "POMjs",
+    "url": "https://github.com/joho1968/POMjs",
+    "category": "Miscellaneous",
+    "self_hostable": true
+  },
+  {
     "name": "Pønskelisten",
     "owner": "aunefyren",
     "repo": "poenskelisten",
@@ -29243,6 +29371,17 @@
     "lastSynced": "2026-12-18T12:22:00.810Z"
   },
   {
+    "name": "Cortex",
+    "owner": "cortexlabs",
+    "repo": "cortex",
+    "url": "https://github.com/cortexlabs/cortex",
+    "category": "ML Ops",
+    "self_hostable": true,
+    "replaces": [
+      "AWS SageMaker"
+    ]
+  },
+  {
     "name": "Metarank",
     "owner": "metarank",
     "repo": "metarank",
@@ -29385,6 +29524,17 @@
     },
     "hasFunding": false,
     "lastSynced": "2026-12-18T12:22:00.810Z"
+  },
+  {
+    "name": "Zilliz",
+    "owner": "towhee-io",
+    "repo": "towhee",
+    "url": "https://github.com/towhee-io/towhee",
+    "category": "ML Ops",
+    "self_hostable": true,
+    "replaces": [
+      "AWS SageMaker"
+    ]
   },
   {
     "name": "Capgo",
@@ -31970,6 +32120,14 @@
     "lastSynced": "2026-12-18T12:22:00.810Z"
   },
   {
+    "name": "Writing",
+    "owner": "josephernest",
+    "repo": "writing",
+    "url": "https://github.com/josephernest/writing",
+    "category": "Note-taking & Editors",
+    "self_hostable": true
+  },
+  {
     "name": "AppFlowy",
     "owner": "AppFlowy-IO",
     "repo": "appflowy",
@@ -32005,6 +32163,17 @@
     },
     "hasFunding": true,
     "lastSynced": "2026-12-18T12:22:00.810Z"
+  },
+  {
+    "name": "Athens Research",
+    "owner": "athensresearch",
+    "repo": "athens",
+    "url": "https://github.com/athensresearch/athens",
+    "category": "Notetaking",
+    "self_hostable": true,
+    "replaces": [
+      "Roam Research"
+    ]
   },
   {
     "name": "Bangle.io",
@@ -32319,6 +32488,20 @@
     },
     "hasFunding": true,
     "lastSynced": "2026-12-18T12:22:00.810Z"
+  },
+  {
+    "name": "Chaos Genius",
+    "owner": "chaos-genius",
+    "repo": "chaos_genius",
+    "url": "https://github.com/chaos-genius/chaos_genius",
+    "category": "Observability and monitoring",
+    "self_hostable": true,
+    "replaces": [
+      "AWS Lookout",
+      "Anodot",
+      "Sisu Data",
+      "Outlier"
+    ]
   },
   {
     "name": "Grafana",
@@ -32886,6 +33069,14 @@
     },
     "hasFunding": true,
     "lastSynced": "2026-12-18T12:22:00.810Z"
+  },
+  {
+    "name": "Passky",
+    "owner": "Rabbit-Company",
+    "repo": "Passky-Server",
+    "url": "https://github.com/Rabbit-Company/Passky-Server",
+    "category": "Password Managers",
+    "self_hostable": true
   },
   {
     "name": "Teampass",
@@ -33985,6 +34176,14 @@
     },
     "hasFunding": true,
     "lastSynced": "2026-12-18T12:22:00.810Z"
+  },
+  {
+    "name": "Homepage by tomershvueli",
+    "owner": "tomershvueli",
+    "repo": "homepage",
+    "url": "https://github.com/tomershvueli/homepage",
+    "category": "Personal Dashboards",
+    "self_hostable": true
   },
   {
     "name": "Homer",
@@ -35301,6 +35500,17 @@
     "homepage": "https://www.qovery.com",
     "hasFunding": false,
     "lastSynced": "2026-12-18T12:22:00.810Z"
+  },
+  {
+    "name": "Space Cloud",
+    "owner": "spacecloud-io",
+    "repo": "space-cloud",
+    "url": "https://github.com/spacecloud-io/space-cloud",
+    "category": "Platform as a service",
+    "self_hostable": true,
+    "replaces": [
+      "Heroku"
+    ]
   },
   {
     "name": "Abilian Hop3",
@@ -41581,6 +41791,14 @@
     },
     "hasFunding": false,
     "lastSynced": "2026-12-18T12:22:00.810Z"
+  },
+  {
+    "name": "Nullboard",
+    "owner": "apankrat",
+    "repo": "nullboard",
+    "url": "https://github.com/apankrat/nullboard",
+    "category": "Task Management & To-do Lists",
+    "self_hostable": true
   },
   {
     "name": "OpenHabitTracker",
