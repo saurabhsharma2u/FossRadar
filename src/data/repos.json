@@ -45385,5 +45385,36 @@
     },
     "hasFunding": false,
     "lastSynced": "2026-12-27T12:56:20.139Z"
+  },
+  {
+    "name": "prism",
+    "owner": "ThamaraiselvanS2005",
+    "repo": "prism",
+    "url": "https://github.com/ThamaraiselvanS2005/prism",
+    "category": "Software development",
+    "self_hostable": true,
+    "alternatives": "Lokalise (placeholder and translation QA checks only)",
+    "description": "Local accessibility and localization testing with Playwright and axe-core. Find clipped translations at 200% text size, trace keyboard focus and compare two reports offline.",
+    "stars": 0,
+    "forks": 12,
+    "license": "MIT",
+    "topics": [
+      "accessibility",
+      "axe-core",
+      "internationalization",
+      "javascript",
+      "keyboard-navigation",
+      "localization",
+      "playwright",
+      "tamil",
+      "visual-testing",
+      "accessibility-testing"
+    ],
+    "language": "JavaScript",
+    "lastCommit": "2026-12-27T12:12:47Z",
+    "archived": false,
+    "homepage": "https://thamaraiselvans2005.github.io/prism/",
+    "hasFunding": false,
+    "lastSynced": "2026-12-27T13:52:14.630Z"
   }
 ]
